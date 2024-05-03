@@ -19,7 +19,8 @@
 
 ###
 
-### 🗂️ [ERD](https://github.com/dnd-side-project/dnd-10th-2-backend/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-ERD)
+### 🗂️ [ERD](https://www.erdcloud.com/d/Tc5gEyiyf4L3mF8Fg)
+### 📜 [ERD 명세서](https://www.erdcloud.com/d/Tc5gEyiyf4L3mF8Fg)
 ### 📖 [API 문서](https://pewter-wall-e50.notion.site/API-0f333c38fbc241ecbe9a80a0847f3149?pvs=4)
 ### ❓ [FAQs](FAQs.md)
 ### 🗓️ [개발 일정 및 마일스톤](Development-Schedule-and-Milestones.md)
