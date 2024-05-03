@@ -1,12 +1,12 @@
 ## 📝 Commit Message Convention
 
-커밋 메시지는 영어로 작성하며, GitHub 이슈 번호를 참조합니다.
+커밋 메시지는 한글로 작성하며, GitHub 이슈 번호를 참조합니다.
 
 ### 기본 형식
 - `[#{issue-number}] <type>: <description>`
 
 #### 예시
-- `[#123] feat: Add login functionality`
+- `[#123] feat: 로그인 기능 구현`
 
 ### Commit Type
 
