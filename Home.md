@@ -1,4 +1,4 @@
-# 🏠 프로젝트 홈
+# Athens Wiki
 
 ## 📋 소개
 안녕하세요~ 들려주셔서 감사합니다 ☺️
@@ -19,10 +19,9 @@
   - 🌴 [Git 브랜치 전략](https://github.com/Athens-org/athens-backend/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-Git-Branch-%EC%A0%84%EB%9E%B5)
   - 🐙 [Git Commit Message 컨벤션](https://github.com/Athens-org/athens-backend/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-Git-Commit-Message-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-###
-
+### Design
 ### 🗂️ [ERD](https://www.erdcloud.com/d/Tc5gEyiyf4L3mF8Fg)
-### 📜 [ERD 명세서](https://mint-dobby.notion.site/ERD-c0bffcc1169647299ad8ecb29dd0452d)
+-  📜 [ERD 명세서](https://mint-dobby.notion.site/ERD-c0bffcc1169647299ad8ecb29dd0452d)
 ### 📖 [API 문서](https://mint-dobby.notion.site/API-815f068c3cdd49a6861e28e6f818bcff?pvs=4)
 ### ❓ [FAQs](FAQs.md)
 ### 🗓️ [개발 일정 및 마일스톤-Github Project](https://github.com/orgs/Athens-org/projects/1)
