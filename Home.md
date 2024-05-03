@@ -1,14 +1,16 @@
 # 🏠 프로젝트 홈
 
 ## 📋 소개
-🌟 **Athens**의 공식 GitHub Wiki 페이지입니다. 🌟
+들려주셔서 감사합니다 😁
+
+🌟 이곳은 **Athens**의 공식 GitHub Wiki 페이지입니다. 🌟
 
 <br>
 
 ## 📚 목차
 
-### 📘 [프로젝트 개요 및 설명](Project-Overview-and-Description.md)
-### 🛠️ [설치 및 설정 가이드](Installation-and-Setup-Guide.md)
+### 📘 [프로젝트 개요 및 설명-준비중](Project-Overview-and-Description.md)
+### 🛠️ [설치 및 설정 가이드-준비중](Installation-and-Setup-Guide.md)
 
 ### 📝 Convention
   - 🖋️ [코딩 컨벤션](https://github.com/Athens-org/athens-backend/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
@@ -23,8 +25,8 @@
 ### 📜 [ERD 명세서](https://mint-dobby.notion.site/ERD-c0bffcc1169647299ad8ecb29dd0452d)
 ### 📖 [API 문서](https://mint-dobby.notion.site/API-815f068c3cdd49a6861e28e6f818bcff?pvs=4)
 ### ❓ [FAQs](FAQs.md)
-### 🗓️ [개발 일정 및 마일스톤](Development-Schedule-and-Milestones.md)
-### 👥 [팀원 및 역할](Team-Members-and-Roles.md)
+### 🗓️ [개발 일정 및 마일스톤-Github Project](https://github.com/orgs/Athens-org/projects/1)
+### 👥 [팀원 및 역할-준비중](Team-Members-and-Roles.md)
 
 <br>
 
