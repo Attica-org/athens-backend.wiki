@@ -20,8 +20,8 @@
   - 🐙 [Git Commit Message 컨벤션](https://github.com/Athens-org/athens-backend/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-Git-Commit-Message-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### Design
-### 🗂️ [ERD](https://www.erdcloud.com/d/Tc5gEyiyf4L3mF8Fg)
--  📜 [ERD 명세서](https://mint-dobby.notion.site/ERD-c0bffcc1169647299ad8ecb29dd0452d)
+### 🗂️ [ERD-수정중](https://www.erdcloud.com/d/tCg3QZ4aJFcPEdjdX)
+-  📜 [ERD 명세서-수정중](https://mint-dobby.notion.site/ERD-c0bffcc1169647299ad8ecb29dd0452d)
 ### 📖 [API 문서](https://mint-dobby.notion.site/API-815f068c3cdd49a6861e28e6f818bcff?pvs=4)
 ### ❓ [FAQs-준비중](FAQs.md)
 ### 🗓️ [개발 일정 및 마일스톤-Github Project](https://github.com/orgs/Athens-org/projects/1)
