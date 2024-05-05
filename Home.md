@@ -29,7 +29,7 @@
 
 ## Docs
 ### 🔐 인증 및 인가 (Authentication & Authorization)
-- [익명 사용자 인증 및 관리를 위한 JWT와 Spring Security 활용 방안]()
+- [익명 사용자 인증 및 관리를 위한 JWT와 Spring Security 활용 방안](https://github.com/Attica-org/athens-backend/wiki/Docs-%7C-%EC%9D%B8%EC%A6%9D-%EB%B0%8F-%EC%9D%B8%EA%B0%80-%7C-%EC%9D%B5%EB%AA%85-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9D%B8%EC%A6%9D-%EB%B0%8F-%EA%B4%80%EB%A6%AC%EB%A5%BC-%EC%9C%84%ED%95%9C-JWT%EC%99%80-Spring-Security-%ED%99%9C%EC%9A%A9-%EB%B0%A9%EC%95%88)
 - []()
 <br>
 
