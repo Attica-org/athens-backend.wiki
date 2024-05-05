@@ -27,6 +27,10 @@
 ### 🗓️ [개발 일정 및 마일스톤-Github Project](https://github.com/orgs/Athens-org/projects/1)
 ### 👥 [팀원 및 역할-준비중](Team-Members-and-Roles.md)
 
+## Docs
+### 🔐 인증 및 인가 (Authentication & Authorization)
+- [익명 사용자 인증 및 관리를 위한 JWT와 Spring Security 활용 방안]()
+- []()
 <br>
 
 ## ℹ️ 추가 정보
