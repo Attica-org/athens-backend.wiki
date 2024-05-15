@@ -36,5 +36,6 @@
 
 ### WebSocket
 - [WebSocket에 JWT 인증 적용하기](https://shout-to-my-mae.tistory.com/430)
+
 ## ℹ️ 추가 정보
 더 많은 정보와 자세한 내용은 각 페이지의 링크를 참조해주세요.
