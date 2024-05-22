@@ -34,6 +34,9 @@
 - [JWT 토큰 기반 인증 및 비회원 사용자(TempUser) 처리 로직](https://github.com/Attica-org/athens-backend/wiki/Docs-%7C-%EC%9D%B8%EC%A6%9D-%EB%B0%8F-%EC%9D%B8%EA%B0%80-%7C-JWT-%ED%86%A0%ED%81%B0-%EA%B8%B0%EB%B0%98-%EC%9D%B8%EC%A6%9D-%EB%B0%8F-%EB%B9%84%ED%9A%8C%EC%9B%90-%EC%82%AC%EC%9A%A9%EC%9E%90(TempUser)-%EC%B2%98%EB%A6%AC-%EB%A1%9C%EC%A7%81)
 <br>
 
+### 🍃 RefreshToken 
+- [RefreshToken 발급 및 관리](https://www.notion.so/JWT-RefreshToken-39ce66c4961744bebfb24a1aa61e56e8)
+
 ### WebSocket
 - [WebSocket에 JWT 인증 적용하기](https://shout-to-my-mae.tistory.com/430)
 
