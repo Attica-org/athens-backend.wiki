@@ -21,7 +21,7 @@
 
 ## Design
 ### UML
-- 🔶 [Use Case Diagram]()
+- 🔶 [Use Case Diagram](https://github.com/Attica-org/athens-backend/wiki/Design-%7C-Use-Case-Diagram)
 - 🔷 [Sequence Diagram]()
 ### ERD
 - 🗂️ [ERD-수정중](https://www.erdcloud.com/d/h5xageKswA6WBDKRP)
