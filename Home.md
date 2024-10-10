@@ -14,8 +14,7 @@
 
 ## 📚 목차
 
-### 📘 [프로젝트 개요 및 설명-준비중](Project-Overview-and-Description.md)
-### 🛠️ [설치 및 설정 가이드-준비중](Installation-and-Setup-Guide.md)
+### 📘 [프로젝트 개요 및 설명](Project-Overview-and-Description.md)
 
 ### 📝 Convention
   - 🖋️ [코딩 컨벤션](https://github.com/Athens-org/athens-backend/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EB%A7%A4%EB%89%B4%EC%96%BC-%7C-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
