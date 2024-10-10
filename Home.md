@@ -7,6 +7,11 @@
 
 <br>
 
+## 📺 시연 영상
+[Athens 토론 시연 영상](https://www.youtube.com/shorts/xFvSu3kIukk)
+
+<br>
+
 ## 📚 목차
 
 ### 📘 [프로젝트 개요 및 설명-준비중](Project-Overview-and-Description.md)
